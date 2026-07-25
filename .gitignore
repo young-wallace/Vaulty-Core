@@ -12,7 +12,6 @@ Frontend/.env
 # Frontend/package-lock.json is intentionally NOT ignored — committed for reproducible installs
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -22,3 +21,8 @@ Frontend/.env
 .DS_Store
 Thumbs.db
 CLAUDE.md
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
+node_modules
